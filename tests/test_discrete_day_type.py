@@ -10,7 +10,7 @@ day_type(day: str) -> str:
     Inv     day != {WD, WE}                           Repräsentant montag     erwartet "invalid"
 
 Grenzen:
-    keine; entweder die Werte liegen in einer der Klassen oder nicht.
+    keine; entweder die Werte liegen in WD, WE oder Inv.
 """
 
 
