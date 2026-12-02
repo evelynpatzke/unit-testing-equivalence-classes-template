@@ -150,7 +150,15 @@ def test_calculate_grade_returns_not_d_below_60():
 
 
 # Klasse F Tests:
-@pytest.mark.parametrize("score, expected", [(60.0 - EPS, "F"), (0.0 + EPS, "F"), (0.0, "F"), (-0.0, "F")])
+@pytest.mark.parametrize(
+    "score, expected",
+    [
+        (60.0 - EPS, "F"),
+        (0.0 + EPS, "F"),
+        (0.0, "F"),
+        (-0.0, "F")
+    ]
+)
 # In F:
 def test_calculate_grade_returns_f_on_boundaries(score, expected):
     assert calculate_grade(score) == expected
