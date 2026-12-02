@@ -13,7 +13,7 @@ temp = temp_celsius
     C       0.0 <= temp < 10.0      Repräsentant 5     erwartet "cold"
     M       10.0 <= temp < 20.0     Repräsentant 15    erwartet "mild"
     W       20.0 <= temp < 30.0     Repräsentant 25    erwartet "warm"
-    H       30.0 <=  temp            Repräsentant 35    erwartet "hot"
+    H       30.0 <=  temp           Repräsentant 35    erwartet "hot"
     Err     nan                     Repräsentant nan   erwartet ValueError
 
 Grenzen:
